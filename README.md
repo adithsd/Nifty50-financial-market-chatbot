@@ -8,7 +8,11 @@ A real-time market intelligence app for Nifty 50 stocks, powered by a LangChain 
 ![SQLite](https://img.shields.io/badge/SQLite-3-lightgrey?style=flat-square&logo=sqlite)
 
 ---
+## Preview
 
+![Dashboard](assets/dashboard.png)
+![Chatbot](assets/chatbot.png)
+![Screener](assets/screener.png)
 ## What it does
 
 - **Dashboard** — Live heatmap, top gainers/losers, volume leaders, and market overview metrics for all 50 Nifty stocks
